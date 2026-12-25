@@ -2,7 +2,7 @@
 // Stratégie : Cache First pour assets statiques, Network Only pour données.
 // Update prompt si nouvelle version détectée.
 
-const CACHE_NAME = 'study-proto-v5';
+const CACHE_NAME = 'study-proto-v6';
 const ASSETS = [
   './',
   './index.html',
